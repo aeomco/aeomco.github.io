@@ -28,3 +28,9 @@ header #menubtn[aria-expanded=true] .hamb i+i{transform:translateY(-3px) rotate(
 
 /* V3.5 — shared header controls and bilingual editorial typography */
 header #theme{min-width:58px}html[lang=ko] h1 .english-editorial,html[lang=ko] h2 .english-editorial,html[lang=ko] h3 .english-editorial{font-family:Georgia,serif;font-weight:400}html[lang=ko] .eyebrow .english-editorial{letter-spacing:.19em}html[lang=ko] .art:after{content:"COLOR / SPECTRUM"}@media(max-width:350px){header #theme,header #language{padding:5px 9px;min-width:48px}header .brand{width:54px}header #menubtn{width:34px}}
+
+/* V3.6 — cross-platform vector arrows; independent of translated text */
+.nav-arrow,.origin-arrow-icon{display:inline-block;width:1em;height:1em;vertical-align:-.13em;flex-shrink:0;color:inherit}
+.menulink .menu-arrow{margin-left:auto;display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0}
+.textlink .nav-arrow{margin-inline-start:.35em}
+.origin-arrow-icon{vertical-align:middle}
