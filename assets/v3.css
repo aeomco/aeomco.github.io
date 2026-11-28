@@ -12,8 +12,8 @@ header .bar{width:auto;max-width:none;margin:0 var(--header-edge);padding:0 15px
 header .brand{width:72px;flex:none;display:flex;align-items:center;min-height:44px}
 header .brand img{width:100%;height:auto}
 header .controls{gap:5px}
-header #language{border:1px solid var(--line);border-radius:999px;padding:5px 13px;min-width:58px;min-height:30px;justify-content:center;font-size:13px;font-weight:600;letter-spacing:0;line-height:1.2;text-transform:none;transition:background .2s,border-color .2s}
-header #language:hover{background:var(--panel);border-color:var(--muted)}
+header #language,header #theme{border:1px solid var(--line);border-radius:999px;padding:5px 13px;min-width:58px;min-height:30px;justify-content:center;font-size:13px;font-weight:600;letter-spacing:0;line-height:1.2;text-transform:none;transition:background .2s,border-color .2s}
+header #language:hover,header #theme:hover{background:var(--panel);border-color:var(--muted)}
 header #menubtn{width:40px;height:44px;justify-content:center;padding:0}
 header #menubtn .label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 header .hamb{width:16px;gap:5px;display:flex;flex-direction:column;align-items:flex-start}
@@ -25,3 +25,6 @@ header #menubtn[aria-expanded=true] .hamb i+i{transform:translateY(-3px) rotate(
 .menuaside #theme{border:1px solid var(--line);border-radius:999px;padding:6px 15px;margin-bottom:24px;letter-spacing:.04em}
 .hero{min-height:calc(88svh - var(--header-height))}
 @media(max-width:760px){:root{--header-height:54px;--header-edge:14px}header .bar{padding:0 12px}header .brand{width:60px}header .controls{gap:2px}.hero{min-height:calc(85svh - var(--header-height))}}
+
+/* V3.5 — shared header controls and bilingual editorial typography */
+header #theme{min-width:58px}html[lang=ko] h1 .english-editorial,html[lang=ko] h2 .english-editorial,html[lang=ko] h3 .english-editorial{font-family:Georgia,serif;font-weight:400}html[lang=ko] .eyebrow .english-editorial{letter-spacing:.19em}html[lang=ko] .art:after{content:"COLOR / SPECTRUM"}@media(max-width:350px){header #theme,header #language{padding:5px 9px;min-width:48px}header .brand{width:54px}header #menubtn{width:34px}}
